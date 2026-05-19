@@ -46,6 +46,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '1000034719772',
     projectId: 'tugas-firebase-pab2',
     authDomain: 'tugas-firebase-pab2.firebaseapp.com',
+    databaseURL: 'https://tugas-firebase-pab2-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'tugas-firebase-pab2.firebasestorage.app',
   );
 
@@ -54,6 +55,7 @@ class DefaultFirebaseOptions {
     appId: '1:1000034719772:android:e0ab69eff43ff9a97667d9',
     messagingSenderId: '1000034719772',
     projectId: 'tugas-firebase-pab2',
+    databaseURL: 'https://tugas-firebase-pab2-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'tugas-firebase-pab2.firebasestorage.app',
   );
 
@@ -62,6 +64,7 @@ class DefaultFirebaseOptions {
     appId: '1:1000034719772:ios:1442b7fa1e8e44c87667d9',
     messagingSenderId: '1000034719772',
     projectId: 'tugas-firebase-pab2',
+    databaseURL: 'https://tugas-firebase-pab2-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'tugas-firebase-pab2.firebasestorage.app',
     iosBundleId: 'com.example.tugasFirebasePab2',
   );
@@ -71,6 +74,7 @@ class DefaultFirebaseOptions {
     appId: '1:1000034719772:ios:1442b7fa1e8e44c87667d9',
     messagingSenderId: '1000034719772',
     projectId: 'tugas-firebase-pab2',
+    databaseURL: 'https://tugas-firebase-pab2-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'tugas-firebase-pab2.firebasestorage.app',
     iosBundleId: 'com.example.tugasFirebasePab2',
   );
@@ -81,6 +85,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '1000034719772',
     projectId: 'tugas-firebase-pab2',
     authDomain: 'tugas-firebase-pab2.firebaseapp.com',
+    databaseURL: 'https://tugas-firebase-pab2-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'tugas-firebase-pab2.firebasestorage.app',
   );
+
 }
